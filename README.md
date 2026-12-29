@@ -1,16 +1,37 @@
-## Hi there 👋
+# Greetings, I'm QuitoRosales 💻
 
-<!--
-**QuitoRosales/QuitoRosales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Open to collaborations
 
-Here are some ideas to get you started:
+> Frontend engineer | SQL & PostgreSQL. Practicing competitive programming. Big on kayaking. Polish & Greek. 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- 📍 Around Manchester United Kingdom
+- 📚 Learning R and Lua
+- 🔨 Building a data pipeline
+
+### About me
+
+- 📍 Based in Manchester United Kingdom
+- 💬 Ask me about databases
+- 🎯 Interested in CLI design and Linux
+
+### Interests
+
+- CLI design
+- Linux
+
+### Spoken languages
+
+- Native Hungarian, learning Japanese
+
+### Daily drivers
+
+- `C#`
+- `C++ & Python`
+- `C & Linux`
+- `JavaScript`
+- `Python & Flask`
+- `TypeScript & Node.js`
+
+_Thanks for stopping by!_
